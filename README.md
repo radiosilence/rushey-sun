@@ -2,7 +2,7 @@
 
 3D sun and shadow simulation of Catford, Ladywell, Brockley, Honor Oak and Lewisham, for finding the bench or the pub garden that is actually in the sun. A sibling of [bpp-sun](https://github.com/radiosilence/bpp-sun), which does the same for Beckenham Place Park.
 
-https://radiosilence.github.io/rushey-sun/
+https://rushey-sun.radiosilence.dev/
 
 Drag the map, scrub the date and time, and the shadows move. Seats in direct sun glow; the list ranks them by share of daylight spent in sun, and can be narrowed to one park or to pubs. Selecting a bench shows its whole year, and *Sit here* drops the camera to eye height facing the way the bench faces, so you can scrub time and see whether the sun is in your eyes. At a picnic table you can swap sides. With location allowed, it finds the nearest bench that is sunny now and will stay so for half an hour.
 
